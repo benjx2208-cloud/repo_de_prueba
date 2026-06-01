@@ -1,1 +1,3 @@
 all start here....
+
+all the troubles solved here
